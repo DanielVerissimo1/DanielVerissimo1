@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=cbacf9&height=220&section=header&text=Daniel%20Verissimo&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=%20Desenvolvedor%20Full-Stack%20Junior&descAlignY=53&descAlign=64" width="100%"/></div>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=d78adf&height=220&section=header&text=Daniel%20Verissimo&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=%20Desenvolvedor%20Full-Stack%20Junior&descAlignY=53&descAlign=64" width="100%"/></div>
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Sobre Mim
 
@@ -49,13 +49,13 @@ Atuo principalmente com o ecossistema JavaScript, com foco em React, Node.js usa
 ## <picture> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width="50"> </picture> Github Status
 
 <p align="center">
-  <img src="https://daniel-github-stats.vercel.app/api?username=DanielVerissimo1&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" width="51%" alt="DanielVerissimo1 github-readme-stats" />
-  <img src="https://daniel-github-stats.vercel.app/api/top-langs/?username=DanielVerissimo1&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true&layout=compact" width="46%" alt="DanielVerissimo1 github-readme-stats-fast" />
+  <img src="https://daniel-github-stats.vercel.app/api?username=DanielVerissimo1&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" width="51%" alt="DanielVerissimo1 github-readme-stats" />
+  <img src="https://daniel-github-stats.vercel.app/api/top-langs/?username=DanielVerissimo1&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true&layout=compact" width="46%" alt="DanielVerissimo1 github-readme-stats-fast" />
 </p>
 
 <div align="center" style="width: 98%; margin: 0 auto;">
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanielVerissimo1&bg_color=000000&color=cbacf9&line=cbacf9&point=cbacf9&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanielVerissimo1&bg_color=000000&color=d78adf&line=d78adf&point=d78adf&area=true&hide_border=true" alt="GitHub Activity Graph"/>
   </a>
 </div>
 
@@ -63,32 +63,32 @@ Atuo principalmente com o ecossistema JavaScript, com foco em React, Node.js usa
 
   <div align="center">
     <a href="https://github.com/DanielVerissimo1/plataforma-inovacao-squad03-front-end">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=plataforma-inovacao-squad03-front-end&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="Topic — Plataforma de
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=plataforma-inovacao-squad03-front-end&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="Topic — Plataforma de
       Inovação" />
     </a>
     <a href="https://github.com/DanielVerissimo1/amotur-front-end">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=amotur-front-end&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="LitorMap — AMOTUR" />
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=amotur-front-end&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="LitorMap — AMOTUR" />
     </a>
     <a href="https://github.com/DanielVerissimo1/central-copa">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=central-copa&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="Central Copa 2026 — Aplicação Full-Stack" />
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=central-copa&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="Central Copa 2026 — Aplicação Full-Stack" />
     </a>
     <a href="https://github.com/DanielVerissimo1/Rocketlog">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=Rocketlog&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="Rocketlog — API de Gerenciamento de Entregas" />
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=Rocketlog&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="Rocketlog — API de Gerenciamento de Entregas" />
     </a>
     <a href="https://github.com/DanielVerissimo1/gerenciamento-biblioteca-front-end">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=gerenciamento-biblioteca-front-end&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="Gerenciamento de
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=gerenciamento-biblioteca-front-end&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="Gerenciamento de
       Biblioteca — Front-End" />
     </a>
     <a href="https://github.com/DanielVerissimo1/gerenciamneto-biblioteca-api">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=gerenciamneto-biblioteca-api&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="Gerenciamento de Biblioteca —
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=gerenciamneto-biblioteca-api&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="Gerenciamento de Biblioteca —
       API REST" />
     </a>
     <a href="https://github.com/DanielVerissimo1/sistema-de-reembolso-refund">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=sistema-de-reembolso-refund&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="Refund — Sistema de Gestão de
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=sistema-de-reembolso-refund&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="Refund — Sistema de Gestão de
       Reembolsos" />
     </a>
     <a href="https://github.com/DanielVerissimo1/explorerepositorios">
-      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=explorerepositorios&theme=midnight-purple&title_color=cbacf9&icon_color=cbacf9&ring_color=cbacf9&hide_border=true" alt="GitHub Explorer — Next.js e API do
+      <img width="395" src="https://daniel-github-stats.vercel.app/api/pin/?username=DanielVerissimo1&repo=explorerepositorios&theme=midnight-purple&title_color=d78adf&icon_color=d78adf&ring_color=d78adf&hide_border=true" alt="GitHub Explorer — Next.js e API do
       GitHub" />
     </a>
   </div>
@@ -119,4 +119,4 @@ Atuo principalmente com o ecossistema JavaScript, com foco em React, Node.js usa
   </samp>
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=cbacf9&height=140&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=d78adf&height=140&section=footer"/>
