@@ -54,8 +54,12 @@ Atuo principalmente com o ecossistema JavaScript, com foco em React, Node.js usa
 </p>
 
 <div align="center" style="width: 98%; margin: 0 auto;">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanielVerissimo1&bg_color=000000&color=8d43e2&line=8d43e2&point=8d43e2&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img
+      width="98%"
+      src="https://github-readme-activity-graph-ten-zeta.vercel.app/graph?username=DanielVerissimo1&bg_color=000000&color=8d43e2&line=8d43e2&point=8d43e2&area=true&hide_border=true"
+      alt="GitHub Activity Graph"
+    />
   </a>
 </div>
 
